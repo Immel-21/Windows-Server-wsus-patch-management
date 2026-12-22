@@ -27,7 +27,7 @@ An automated on-premises patch management and staged deployment lab built on **W
 ### 1. WSUS Role Installation & Initial Synchronization (`SRV-WSUS`)
 Installed the WSUS role via PowerShell, initialized the update content directory on `E:\WSUS`, and completed metadata synchronization with Microsoft Update for Windows 10/11 Critical and Security updates.
 
-![WSUS Synchronization Status](evidences/01-wsus-sync-status.png)
+![WSUS Synchronization Status](evidences/01-wsus-sync-status.PNG)
 
 ---
 
@@ -41,28 +41,28 @@ Configured two custom computer groups (`Pilot-Workstations` and `Production-Work
 ### 3. Group Policy Object (GPO) Configuration (`DC01`)
 Created and linked the **`WSUS-Client-Configuration`** GPO to the `Workstations` Organizational Unit, enforcing automatic update scheduling, intranet WSUS server targeting (`http://lab-test.local`), and `Pilot-Workstations` group assignment.
 
-![GPO WSUS Settings](evidences/03-gpo-wsus-settings.png)
+![GPO WSUS Settings](evidences/03-gpo-wsus-settings.PNG)
 
 ---
 
 ### 4. Client GPO Enforcement & Registry Verification (`CLIENT01`)
 Forced a Group Policy refresh (`gpupdate /force`), triggered an update scan (`UsoClient StartScan`), and audited the Windows Registry (`HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate`) to confirm the endpoint received the intranet WSUS URL and target group.
 
-![Client Registry Verification](evidences/04-client-registry-gpresult.png)
+![Client Registry Verification](evidences/04-client-registry-gpresult.PNG)
 
 ---
 
 ### 5. Update Approval for Pilot Ring (`SRV-WSUS`)
 Verified that `CLIENT01.Lab-test.local` checked into the `Pilot-Workstations` group and approved selected Critical and Security updates specifically for the Pilot ring.
 
-![WSUS Update Approval](evidences/05-wsus-update-approval.png)
+![WSUS Update Approval](evidences/05-wsus-update-approval.PNG)
 
 ---
 
 ### 6. End-to-End Patch Installation Verification (`CLIENT01`)
 Confirmed that `CLIENT01` downloaded and installed the approved updates directly from `SRV-WSUS.Lab-test.local`, completing the end-to-end patch lifecycle.
 
-![Client Update Installed](evidences/06-client-update-installed.png)
+![Client Update Installed](evidences/06-client-update-installed.PNG)
 
 ---
 
