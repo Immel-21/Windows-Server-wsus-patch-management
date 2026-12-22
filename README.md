@@ -85,4 +85,4 @@ windows-server-wsus-patch-management/
 ---
 
 ## 💡 Industry Context & Cloud Transition
-While Microsoft announced the deprecation of new feature development for WSUS starting in Windows Server 2025, on-premises WSUS remains widely deployed across regulated, air-gapped, and hybrid corporate environments. The patch governance principles demonstrated in this lab—**staged rollout rings, GPO enforcement, bandwidth optimization, and compliance verification**—directly translate to modern cloud management platforms such as **Microsoft Intune** and **Windows Autopatch**.
+While Microsoft announced the deprecation of new feature development for WSUS starting in Windows Server 2025, on-premises WSUS remains widely deployed across regulated, air-gapped, and hybrid corporate environments. The patch governance principles demonstrated in this lab-**staged rollout rings, GPO enforcement, bandwidth optimization, and compliance verification**-directly translate to modern cloud management platforms such as **Microsoft Intune** and **Windows Autopatch**.
